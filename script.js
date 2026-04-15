@@ -8,7 +8,7 @@
             starSpeed: 2,
             lastSpeedIncrease: 0
         };
-
+// udate some falling stars positions and handle collisions
         // Canvas setup
         const canvas = document.getElementById('gameCanvas');
         const ctx = canvas.getContext('2d');
